@@ -8,6 +8,7 @@ version '1.0.0'
 ui_page 'html/index.html'
 
 shared_scripts {
+    '@ascend-base/bridge/qb/names.lua', -- keep first
     'config.lua',
     '@ascend-base/shared/locale.lua',
     'locales/en.lua',
@@ -23,3 +24,5 @@ files {
     'html/style.css',
     'html/reset.css'
 }
+
+provide 'qb-storerobbery'
